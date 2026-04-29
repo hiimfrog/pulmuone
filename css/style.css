@@ -1,0 +1,573 @@
+/* 글씨체 : Montserrat(구글폰트로 연결해봅시다!)
+글씨크기 : 15px
+줄간격 : 140%
+글씨색 : #333
+중앙정렬기준 : 1140px
+ */
+* {
+    padding: 0;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+body {
+    font-family: "Montserrat";
+    font-size: 15px;
+    line-height: 140%;
+    color: #333;
+}
+
+/* top */
+.top_wrap {
+    background-color: #eee;
+    height: 30px;
+    border-bottom: 1px solid #ddd;
+}
+
+.top {
+    box-sizing: border-box;
+    padding-top: 4px;
+    height: 30px;
+    margin: 0px auto;
+    width: 1140px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.top_link {
+    display: flex;
+}
+
+.top_link li a {
+    display: block;
+    color: #8b8b8b;
+}
+
+.l li a {
+    padding-right: 20px;
+}
+
+.r li a {
+    padding-left: 20px;
+}
+
+/* header */
+.header {
+    position: relative;
+    /* icon */
+    box-sizing: border-box;
+    padding-top: 15px;
+    width: 1140px;
+    height: 80px;
+    margin: 0px auto;
+    display: flex;
+}
+
+.gnb {
+    display: flex;
+    margin-left: 30px;
+}
+
+.gnb li a {
+    display: block;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 22px;
+
+}
+
+.gnb li a:hover {
+    color: rgb(78, 182, 47);
+}
+
+.icon {
+
+    display: flex;
+    position: absolute;
+    right: 0px;
+    top: 8px;
+}
+
+.icon li a {
+    display: block;
+    padding: 22px 0px 18px 25px;
+}
+
+/*banner */
+.section1 {
+    height: 1350px;
+    background-color: #eee;
+}
+
+.banner {
+    height: 561px;
+    background: url(../images/main_banner.jpg) top 0 center no-repeat;
+    background-size: cover;
+}
+
+.banner_box {
+    margin: 0px auto;
+    width: 1140px;
+    height: 700px;
+    position: relative;
+    /* contents_1 */
+}
+
+.contents_1 {
+    box-sizing: border-box;
+    padding: 30px;
+    width: 1140px;
+    height: 200px;
+    background-color: #fff;
+    margin: 0px auto;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    box-shadow: 4px 4px 4px #ccc;
+}
+
+.contents_1 h1 {
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.c_icon {
+    display: flex;
+    border-right: 1px dashed #ddd;
+    padding-right: 20px;
+    margin-right: 40px;
+}
+
+.c_icon li a {
+    display: block;
+    padding: 10px;
+    text-align: center;
+}
+
+.box {
+    display: flex;
+}
+
+.box h1 {
+    line-height: 40px;
+}
+
+span {
+    font-weight: 600;
+}
+
+.login {
+    padding-left: 130px;
+}
+
+.login a {
+    padding: 15px 23px;
+    color: #fff;
+    display: inline-block;
+    background-color: rgb(78, 182, 47);
+}
+
+.contents_2 {
+    width: 1140px;
+    margin: 100px auto;
+    text-align: center;
+}
+
+.contents_2 h1 {
+    font-weight: 400;
+
+}
+
+.menu {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu li {
+    border: 1px solid #ccc;
+
+}
+
+.menu li a {
+    display: block;
+    background-color: #fff;
+    padding-bottom: 30px;
+}
+
+.recommend {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.recommend h2 {
+    font-weight: 500;
+    margin-right: 10px;
+}
+
+.recommend a {
+    display: block;
+}
+
+/* section 2 */
+.section2 {
+    height: 170px;
+    background: url(../images/sub_banner1.jpg) no-repeat center center;
+    background-size: 100%;
+}
+
+/* section 3 */
+.section3_wrap {}
+
+.section3 {
+    display: flex;
+    justify-content: space-between;
+    width: 1140px;
+    margin: 50px auto;
+}
+
+.lnb_wrap {
+    box-sizing: border-box;
+    width: 200px;
+    padding-left: 10px;
+}
+
+/* lnb (left)*/
+.lnb {
+    padding: 8px 0px;
+    color: #858585;
+}
+
+.lnb li a {
+    font-size: 18px;
+    display: block;
+    padding: 15px 12px;
+
+    font-weight: 600;
+}
+
+.lnb li a:hover {
+    color: #fff;
+    background-color: rgb(255, 136, 0);
+}
+
+.on {
+    color: #fff;
+    background-color: rgb(255, 136, 0);
+}
+
+/* menu st (right)*/
+.menu_st {
+    width: 900px;
+}
+
+.menu_st span {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.first {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    width: 900px;
+}
+
+.no1 {
+    border: 1px solid #bbb;
+    box-sizing: border-box;
+    padding: 30px;
+    width: 595px;
+    height: 450px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    /* heart */
+}
+
+
+
+.no1 span {
+    font-size: 40px;
+    color: rgb(16, 173, 16);
+    font-weight: 700;
+}
+
+.text_box {
+    width: 300px;
+}
+
+.img_box {
+    padding-top: 40px;
+    width: 243px;
+}
+
+.no1 a {
+    display: block;
+}
+
+.no1 h1 {
+    line-height: 35px;
+    margin-bottom: 20px;
+}
+
+.no1_p {
+    padding: 10px 10px 5px 10px;
+    display: inline-block;
+    border: 1px solid rgb(16, 173, 16);
+    margin-bottom: 30px;
+}
+
+.no1 .heart {
+    width: 27px;
+    height: 23px;
+    background: url(../images/heart2.png) no-repeat;
+    position: absolute;
+    top: 30px;
+    right: 30px;
+}
+
+.no2 {
+    border: 1px solid #bbb;
+    width: 290px;
+    height: 450px;
+    padding: 30px;
+    box-sizing: border-box;
+    position: relative;
+    /* heart */
+}
+
+.no2 .heart {
+    width: 27px;
+    height: 23px;
+    background: url(../images/heart2.png) no-repeat;
+    position: absolute;
+    top: 30px;
+    right: 30px;
+}
+
+.text {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.text .bold {
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.second {
+    box-sizing: border-box;
+    padding-top: 15px;
+    width: 900px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.no3 {
+    padding: 30px;
+    box-sizing: border-box;
+    border: 1px solid #bbb;
+    width: 290px;
+    height: 450px;
+    position: relative;
+    /* heart */
+}
+
+.no3 .heart {
+    width: 27px;
+    height: 23px;
+    background: url(../images/heart2.png) no-repeat;
+    position: absolute;
+    top: 30px;
+    right: 30px;
+}
+
+.no4 {
+    padding: 30px;
+    box-sizing: border-box;
+    border: 1px solid #bbb;
+    width: 290px;
+    height: 450px;
+    position: relative;
+    /* heart */
+}
+
+.no4 .heart {
+    width: 27px;
+    height: 23px;
+    background: url(../images/heart2.png) no-repeat;
+    position: absolute;
+    top: 30px;
+    right: 30px;
+}
+
+.no5 {
+
+    padding: 30px;
+    box-sizing: border-box;
+    border: 1px solid #bbb;
+    width: 290px;
+    height: 450px;
+    position: relative;
+    /* heart */
+}
+
+.no5 .heart {
+    width: 27px;
+    height: 23px;
+    background: url(../images/heart2.png) no-repeat;
+    position: absolute;
+    top: 30px;
+    right: 30px;
+}
+
+
+.heart:hover {
+    background: url(../images/heart2_h.png);
+}
+
+/* section4 */
+.section4 {
+    height: 320px;
+    background: url(../images/sub_banner2.jpg) no-repeat center center;
+    background-size: 100%;
+}
+
+/* section5 */
+.section5_wrap {
+    background-color: #eee;
+    height: 280px;
+}
+
+.section5 {
+    padding-top: 50px;
+    box-sizing: border-box;
+    height: 280px;
+    width: 1140px;
+    margin: 0px auto;
+}
+
+.section5 h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.q {
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.green {
+    color: rgb(16, 173, 16);
+    margin-bottom: 5px;
+}
+
+.q li {
+    box-sizing: border-box;
+    width: 24%;
+    display: flex;
+    background-color: #fff;
+}
+
+.q li a {
+    box-sizing: border-box;
+    padding: 30px 10px;
+    display: block;
+}
+
+.q li a img {
+    padding: 10px;
+}
+
+
+/* section6 */
+
+.section6 {
+    display: flex;
+    width: 1140px;
+    margin: 50px auto;
+}
+
+.left_box {
+    width: 550px;
+}
+
+.section6 h2 {
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.important li a {
+    padding-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.right_box {
+    width: 550px;
+    margin-left: 50px;
+}
+
+.center {
+    padding-right: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.button a {
+    margin-top: 10px;
+    color: #bbb;
+    display: inline-block;
+    border: 1px solid #bbb;
+    padding: 5px;
+}
+
+/* section7 */
+.footer {
+    box-sizing: border-box;
+    height: 40px;
+    background-color: #eee;
+    border-top: 1px solid #c5c5c5;
+    border-bottom: 1px solid #c5c5c5;
+}
+
+.footer_top {
+    width: 1140px;
+    height: 40px;
+    margin: 0px auto;
+}
+
+.footer_link {
+    display: flex;
+
+}
+
+.footer_link li a {
+    padding-top: 10px;
+    display: block;
+    padding-right: 10px;
+}
+
+.footer_bottom {
+    font-size: 13px;
+    padding-top: 20px;
+    display: flex;
+    width: 1140px;
+    height: 100px;
+    margin: 0px auto;
+}
+
+.footer_bottom .logo {
+    margin-right: 20px;
+}
